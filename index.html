@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Calculator</title>
+</head>
+<body>
+  <h2>Simple Calculator</h2>
+
+  <label>Enter 1st no:</label>
+  <input type="number" id="num1"><br><br>
+
+  <label>Enter operator:</label>
+  <input type="text" id="op"><br><br>
+
+  <label>Enter 2nd no:</label>
+  <input type="number" id="num2"><br><br>
+
+  <button onclick="compute()">COMPUTE</button>
+
+  <h3 id="result"></h3>
+
+  <script>
+    function compute() {
+      var num1 = parseFloat(document.getElementById("num1").value);
+      var num2 = parseFloat(document.getElementById("num2").value);
+      var op = document.getElementById("op").value;
+      var result;
+
+      if (op == "+") result = num1 + num2;
+      else if (op == "-") result = num1 - num2;
+      else if (op == "*") result = num1 * num2;
+      else if (op == "/") result = num1 / num2;
+      else result = "Invalid operator";
+
+      document.getElementById("result").innerHTML = "Result: " + result;
+    }
+  </script>
+</body>
+</html>
